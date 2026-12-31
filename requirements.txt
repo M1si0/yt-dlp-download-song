@@ -1,0 +1,16 @@
+altgraph==0.17.5
+brotli==1.2.1
+certifi==2026.11.20
+charset-normalizer==3.5.3
+idna==3.22
+markdown-it-py==4.4.0
+mdurl==0.1.2
+mutagen==1.48.1
+pycryptodomex==3.24.2
+Pygments==2.21.1
+requests==2.34.2
+rich==15.0.0
+urllib3==2.8.1
+websockets==17.4
+yt-dlp==2026.12.12
+yt-dlp-ejs==0.9.0
