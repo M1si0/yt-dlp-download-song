@@ -59,7 +59,8 @@ def download(url):
 def downloadPlaylist(url):
     ydl_opts = {
         'format': 'bestaudio/best',
-        'outtmpl': "/home/michael/Downloads/DownloadedSongs/" + "%(playlist_index)s. %(title)s.%(ext)s",
+        'paths': {"home": str(downloads)},
+        'outtmpl': "%(playlist_index)s. %(title)s.%(ext)s",
         'quiet': True,
         'no_warnings': True,
         'postprocessors': [
